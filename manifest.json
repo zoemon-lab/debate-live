@@ -1,0 +1,27 @@
+{
+  "name": "ディベートライブ｜ディベートの意見と「わかる」をリアルタイムで",
+  "short_name": "ディベートライブ",
+  "description": "ディベートや話し合いで、生徒がQRコードを読むと、今どちらの意見か・感想・「わかる！」をタブレットから送れます。電子黒板では、意見のかたむきと「わかる」の盛り上がりがその場で動き、どの場面で考えが変わったかをグラフと記録で残せます。名前なし",
+  "id": "/debate-live/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#6d28d9",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
